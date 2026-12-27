@@ -1,0 +1,18 @@
+# Environment variables
+.env
+
+# Virtual environment
+myenv/
+venv/
+.venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# VS Code
+.vscode/
+
+.db
+*.db-wal
+*.db-shm
